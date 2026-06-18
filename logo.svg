@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" role="img" aria-label="Plantemadsen">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9a961"/>
+      <stop offset="100%" stop-color="#a8884a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stengel -->
+  <path d="M 30 56 Q 30 40 30 26" stroke="#1a2e1f" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+
+  <!-- Venstre blad -->
+  <path d="M 30 30
+           Q 12 28 8 14
+           Q 22 16 30 30 Z"
+        fill="url(#leafGrad)" stroke="#1a2e1f" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M 30 30 Q 20 22 10 16" stroke="#1a2e1f" stroke-width="0.6" fill="none" opacity="0.6"/>
+
+  <!-- Høyre blad -->
+  <path d="M 30 22
+           Q 50 18 54 4
+           Q 38 8 30 22 Z"
+        fill="url(#leafGrad)" stroke="#1a2e1f" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M 30 22 Q 42 14 52 6" stroke="#1a2e1f" stroke-width="0.6" fill="none" opacity="0.6"/>
+
+  <!-- Senterblad (liten, topp) -->
+  <path d="M 30 18
+           Q 30 8 24 4
+           Q 30 6 30 18 Z"
+        fill="#1a2e1f" opacity="0.85"/>
+</svg>
